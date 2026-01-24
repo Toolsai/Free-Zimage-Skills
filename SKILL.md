@@ -1,6 +1,6 @@
 ---
 name: zimage-generation
-description: Generate high-quality images using ModelScope's Z-Image API. Use this skill when the user wants to generate images using the specific Z-Image model or ModelScope API they provided. Trigger words: "Zimage", "ModelScope", "generate zimage".
+description: "Generate high-quality images using ModelScope's Z-Image API. Use this skill when the user wants to generate images using the specific Z-Image model or ModelScope API they provided. Trigger words: 'Zimage', 'ModelScope', 'generate zimage'."
 ---
 
 # Z-Image Generation Skill
