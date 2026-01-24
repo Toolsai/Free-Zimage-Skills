@@ -127,7 +127,7 @@ def generate_image(prompt, output_path=None, api_key=None, model=None, size="102
                     print(f"Details: {data}")
                     return False
                 
-                elif status in ["PENDING", "RUNNING", "QUEUED"]:
+                elif status in ["PENDING", "RUNNING", "QUEUED", "PROCESSING"]:
                     print(f"Status: {status}...", end="\r")
                 else:
                     print(f"Unknown status: {status}")
